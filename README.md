@@ -52,7 +52,7 @@
 <table align="center">
   <tr>
     <td>
-      <b>Mahoraga AI SOC</b><br>
+      <b><a href="https://github.com/M4H0R4G4/mahoraga-ai-soc">Mahoraga AI SOC</a></b><br>
       Plataforma local que monitora processos, conexões, logs do sistema, persistência e alterações de arquivos de um computador.
       Um agente nativo envia a telemetria ao backend, o motor de IA classifica os eventos, e a correlação agrupa os alertas em incidentes com relatório.<br><br>
       <sub>Python · FastAPI · PostgreSQL · React · TypeScript · Docker</sub>
