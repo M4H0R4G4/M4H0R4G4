@@ -1,176 +1,48 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=31D7EC&height=120&section=header"/>
+<!-- Gerado por profile/render.mjs. Para mudar algo, edite profile/config.json e rode npm run render. -->
 
-<div align="center">
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="Matheus Costa Silva: Cibersegurança Júnior · SOC N1 · Threat Intelligence. São Paulo, Brasil."></picture>
+</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=30&duration=3000&pause=1000&color=31D7EC&center=true&vCenter=true&width=900&lines=Matheus+Costa+Silva;Ciberseguran%C3%A7a+J%C3%BAnior+%E2%80%A2+SOC+N1;Threat+Intelligence)](https://git.io/typing-svg)
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="Sobre mim, em forma de git log: feat: fundei a MHRG.DIGITAL (sites, auditoria e marketing) (nov 2026); feat: prevenção a fraudes na HS Prevent (set 2026); learn: CS50 de IA de Harvard concluído (2026); lab: triagem de alertas e logs Sysmon no Splunk (2026); chore: suporte de TI voluntário na Cyberdimension (abr 2026); init: graduação em Defesa Cibernética na FIAP (2026)."></picture>
+</p>
 
-</div>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: Splunk, Sysmon, MITRE ATT&amp;CK, Wireshark, Python, Linux, Bash, Docker, Windows, Red Hat, AWS, Qualys, Git, GitHub, OSINT, TCP/IP · DNS."></picture>
+</p>
 
----
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Números do GitHub (dados de exemplo): 248 commits, 16 PRs, 9 issues, 12 estrelas, 14 repositórios."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Linguagens (dados de exemplo): Python 64,0%, HTML 21,0%, Shell 7,0%, CSS 5,0%, JavaScript 3,0%."></picture>
+</p>
 
-<table>
-  <tr>
-    <td width="160">
-      <img src="https://github.com/M4H0R4G4.png" width="150" style="border-radius: 50%;" alt="Foto de perfil do GitHub">
-    </td>
-    <td>
-      <h3>Resumo profissional</h3>
-      <p>
-        Formação em Defesa Cibernética pela FIAP e fundador da <b>MHRG.DIGITAL</b>, com experiência em prevenção a fraudes e atendimento a usuários.<br>
-        Em projetos e laboratórios, pratico triagem de alertas, análise de logs Windows e Sysmon no Splunk e investigação de indicadores de comprometimento (IOCs) com apoio do MITRE ATT&amp;CK.<br>
-        Concluí o CS50 de IA de Harvard e inicio em 2027 o MBA em Data Science e IA da FIAP, para aplicar dados e IA à análise de ameaças.
-      </p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contribuições (dados de exemplo): 673 no último ano, sequência atual de 1 dias, maior sequência de 8 dias."></picture>
+</p>
 
----
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/certifications-dark.svg"><img src="profile/cards/certifications-light.svg" width="100%" alt="Certificações: Splunk Core User, Analista SOC Essentials · IBSEC, CTIGA · Red Team Leaders, CSEDP · The SecOps Group, CSCSO · ICTTF, CPPS · Hack &amp; Fix, CS50 Introduction to AI with Python · Harvard, ISO/IEC 27001 Associate · SkillFront, ISO/IEC 20000 Associate · SkillFront, Lead Auditor ISO/IEC 27001:2022, Lead Auditor ISO/IEC 27701:2025, Lead Auditor ISO/IEC 42001:2023, CCEP, CCDL, Qualys VMDR, Red Hat RH124, Red Hat RH134, Fundamentos de AWS · Treina Brasil, Data-Driven."></picture>
+</p>
 
-<h3 align="center">Competências técnicas</h3>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projetos em destaque."></picture>
+</p>
 
-<div align="center">
+<p align="center">
+<a href="https://github.com/M4H0R4G4/anti-ransomware-blue-team"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="anti-ransomware-blue-team: Projeto em equipe (FIAP + Pride Security): monitora arquivos com Python, detecta comportamento suspeito e recomenda contenção e recuperação."></picture></a>
+<a href="https://github.com/M4H0R4G4/mahoraga-mitre-soc"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="mahoraga-mitre-soc: Painel para visualizar técnicas do MITRE ATT&amp;CK e organizar eventos em uma linha do tempo para apoiar a análise no SOC."></picture></a>
+<a href="https://github.com/M4H0R4G4/mahoraga-ai-soc"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="mahoraga-ai-soc: Monitoramento de endpoint com agente nativo, triagem de alertas por IA e investigação local."></picture></a>
+<a href="https://github.com/M4H0R4G4/Awareness-Lab-Anti-Phishing-Simulator"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="Awareness-Lab-Anti-Phishing-Simulator: Laboratório interativo de conscientização (blue team) focado em detecção de phishing e no comportamento do usuário."></picture></a>
+</p>
 
-<img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white" alt="Splunk">
-<img src="https://img.shields.io/badge/MITRE_ATT%26CK-E02B2B?style=for-the-badge" alt="MITRE ATT&CK">
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+<p align="center">
+<a href="https://matheus-costa-silva-portfolio.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img src="profile/cards/link-1-light.svg" width="23%" alt="Portfólio"></picture></a>
+<a href="https://github.com/M4H0R4G4"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img src="profile/cards/link-2-light.svg" width="23%" alt="GitHub"></picture></a>
+<a href="https://www.linkedin.com/in/matheus-costa-silva-1a0503353"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img src="profile/cards/link-3-light.svg" width="23%" alt="LinkedIn"></picture></a>
+<a href="mailto:costasilvamatheus93@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><img src="profile/cards/link-4-light.svg" width="23%" alt="E-mail"></picture></a>
+</p>
 
-</div>
-
-<table align="center">
-  <tr>
-    <td><b>SOC e resposta a incidentes</b></td>
-    <td>SIEM (Splunk), triagem, análise de logs Windows e Sysmon, coleta e documentação de evidências e análise de phishing</td>
-  </tr>
-  <tr>
-    <td><b>Inteligência de ameaças</b></td>
-    <td>Análise de IOCs, MITRE ATT&amp;CK e fundamentos de OSINT</td>
-  </tr>
-  <tr>
-    <td><b>Redes e automação</b></td>
-    <td>TCP/IP, DNS, Wireshark, Python, Linux e Docker</td>
-  </tr>
-</table>
-
----
-
-<h3 align="center">Experiência</h3>
-
-<table>
-  <tr>
-    <td>
-      <b>MHRG.DIGITAL</b> · Fundador (Founder)<br>
-      <sub>nov/2026 – atual</sub>
-      <ul>
-        <li>Estruturei a marca e desenvolvi o site.</li>
-        <li>O negócio oferece criação de sites, auditoria de segurança e marketing digital.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <b>HS Prevent</b> · Auxiliar de Prevenção a Fraude<br>
-      <sub>set/2026 – atual</sub>
-      <ul>
-        <li>Analiso e registro ocorrências e sigo procedimentos internos no tratamento de situações de risco.</li>
-        <li>Atendo por telefone e chat.</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <b>Cyberdimension</b> · Voluntário de Tecnologia e Suporte de TI<br>
-      <sub>abr/2026 – set/2026</sub>
-      <ul>
-        <li>Apoiei usuários na triagem e resolução de problemas de TI.</li>
-        <li>Apoiei rotinas de configuração de equipamentos e sistemas.</li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
----
-
-<h3 align="center">Projetos de cibersegurança</h3>
-
-<table>
-  <tr>
-    <td>
-      <b>Detecção de ransomware</b> · FIAP + Pride Security<br>
-      Projeto em equipe com monitoramento de alterações em arquivos em Python, análise de comportamento suspeito e recomendações de contenção e recuperação.
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <b>Plataforma MITRE SOC</b> · Projeto pessoal<br>
-      Painel para visualizar técnicas do MITRE ATT&amp;CK e organizar eventos em uma linha do tempo para apoio à análise.
-    </td>
-  </tr>
-</table>
-
----
-
-<table>
-  <tr>
-    <td valign="top">
-      <h3>Formação</h3>
-      <b>FIAP</b> · Graduação em Defesa Cibernética<br><sub>2026 – 2027</sub><br><br>
-      <b>FIAP</b> · MBA em Data Science e Inteligência Artificial<br><sub>2027 – 2028</sub>
-    </td>
-    <td valign="top">
-      <h3>Idiomas</h3>
-      Inglês: avançado<br>
-      Espanhol: intermediário<br>
-      Português: nativo
-    </td>
-  </tr>
-</table>
-
-<h3 align="center">Certificações e credenciais</h3>
-
-<table>
-  <tr>
-    <td><b>Cibersegurança</b></td>
-    <td>Splunk Core User; Analista SOC Essentials (IBSEC); CTIGA (Red Team Leaders); CSEDP (The SecOps Group); CSCSO (ICTTF); CPPS (Hack &amp; Fix)</td>
-  </tr>
-  <tr>
-    <td><b>Inteligência artificial</b></td>
-    <td>CS50's Introduction to Artificial Intelligence with Python (Harvard, 2026)</td>
-  </tr>
-  <tr>
-    <td><b>Governança e auditoria</b></td>
-    <td>ISO/IEC 27001 Associate e ISO/IEC 20000 Associate (SkillFront); Lead Auditor ISO/IEC 27001:2022, ISO/IEC 27701:2025 e ISO/IEC 42001:2023 (Mastermind)</td>
-  </tr>
-  <tr>
-    <td><b>Outras credenciais</b></td>
-    <td>CCEP e CCDL</td>
-  </tr>
-  <tr>
-    <td><b>Cursos e badges</b></td>
-    <td>Qualys VMDR; Red Hat System Administration I e II (RH124/RH134); fundamentos de AWS (Treina Brasil); Data-Driven (2026)</td>
-  </tr>
-</table>
-
----
-
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=31D7EC&center=true&vCenter=true&width=900&lines=Vamos+conversar+sobre+seguran%C3%A7a+e+dados%3F)](https://git.io/typing-svg)
-
-<a href="https://www.linkedin.com/in/matheus-costa-silva-1a0503353">
-  <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
-<a href="https://github.com/M4H0R4G4">
-  <img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</a>
-
-<br><br>
-
-<img src="https://github-readme-stats.vercel.app/api?username=M4H0R4G4&show_icons=true&theme=radical&hide_border=true" alt="Estatísticas do GitHub">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=M4H0R4G4&layout=compact&theme=radical&hide_border=true" alt="Linguagens mais usadas">
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=31D7EC&height=120&section=footer"/>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="git push origin main: Everything up-to-date."></picture>
+</p>

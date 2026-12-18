@@ -1,0 +1,118 @@
+{
+  "username": "M4H0R4G4",
+  "headerName": "MATHEUS",
+  "fullName": "Matheus Costa Silva",
+  "role": "Cibersegurança Júnior · SOC N1 · Threat Intelligence",
+  "location": "São Paulo, Brasil",
+  "languages": "Português nativo · Inglês avançado · Espanhol intermediário",
+  "avatar": {
+    "file": "avatar.jpg",
+    "crop": { "left": 0.0, "top": 0.03, "size": 0.9 },
+    "flipInDark": false,
+    "background": 0.86
+  },
+  "about": {
+    "prompt": "git log --graph --oneline",
+    "commits": [
+      { "message": "feat: fundei a MHRG.DIGITAL (sites, auditoria e marketing)", "date": "nov 2026" },
+      { "message": "feat: prevenção a fraudes na HS Prevent", "date": "set 2026" },
+      { "message": "learn: CS50 de IA de Harvard concluído", "date": "2026" },
+      { "message": "lab: triagem de alertas e logs Sysmon no Splunk", "date": "2026" },
+      { "message": "chore: suporte de TI voluntário na Cyberdimension", "date": "abr 2026" },
+      { "message": "init: graduação em Defesa Cibernética na FIAP", "date": "2026" }
+    ],
+    "next": "# próximo: MBA em Data Science e IA na FIAP (2027)"
+  },
+  "stack": [
+    { "name": "Splunk", "icon": "splunk" },
+    { "name": "Sysmon", "icon": "custom:sysmon" },
+    { "name": "MITRE ATT&CK", "icon": "custom:mitre" },
+    { "name": "Wireshark", "icon": "wireshark" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "Bash", "icon": "gnubash" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Windows", "icon": "custom:windows" },
+    { "name": "Red Hat", "icon": "redhat" },
+    { "name": "AWS", "icon": "custom:cloud" },
+    { "name": "Qualys", "icon": "qualys" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "OSINT", "icon": "custom:osint" },
+    { "name": "TCP/IP · DNS", "icon": "custom:network" }
+  ],
+  "certifications": [
+    {
+      "group": "cibersegurança",
+      "items": [
+        "Splunk Core User",
+        "Analista SOC Essentials · IBSEC",
+        "CTIGA · Red Team Leaders",
+        "CSEDP · The SecOps Group",
+        "CSCSO · ICTTF",
+        "CPPS · Hack & Fix"
+      ]
+    },
+    {
+      "group": "inteligência artificial",
+      "items": ["CS50 Introduction to AI with Python · Harvard"]
+    },
+    {
+      "group": "governança e auditoria",
+      "items": [
+        "ISO/IEC 27001 Associate · SkillFront",
+        "ISO/IEC 20000 Associate · SkillFront",
+        "Lead Auditor ISO/IEC 27001:2022",
+        "Lead Auditor ISO/IEC 27701:2025",
+        "Lead Auditor ISO/IEC 42001:2023"
+      ]
+    },
+    { "group": "outras", "items": ["CCEP", "CCDL"] },
+    {
+      "group": "cursos e badges",
+      "items": [
+        "Qualys VMDR",
+        "Red Hat RH124",
+        "Red Hat RH134",
+        "Fundamentos de AWS · Treina Brasil",
+        "Data-Driven"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "anti-ransomware-blue-team",
+      "url": "https://github.com/M4H0R4G4/anti-ransomware-blue-team",
+      "description": "Projeto em equipe (FIAP + Pride Security): monitora arquivos com Python, detecta comportamento suspeito e recomenda contenção e recuperação.",
+      "language": "Python",
+      "tags": ["blue team", "ransomware", "FIAP"]
+    },
+    {
+      "name": "mahoraga-mitre-soc",
+      "url": "https://github.com/M4H0R4G4/mahoraga-mitre-soc",
+      "description": "Painel para visualizar técnicas do MITRE ATT&CK e organizar eventos em uma linha do tempo para apoiar a análise no SOC.",
+      "language": "HTML",
+      "tags": ["MITRE ATT&CK", "SOC", "timeline"]
+    },
+    {
+      "name": "mahoraga-ai-soc",
+      "url": "https://github.com/M4H0R4G4/mahoraga-ai-soc",
+      "description": "Monitoramento de endpoint com agente nativo, triagem de alertas por IA e investigação local.",
+      "language": "Python",
+      "tags": ["SOC", "IA", "endpoint"]
+    },
+    {
+      "name": "Awareness-Lab-Anti-Phishing-Simulator",
+      "url": "https://github.com/M4H0R4G4/Awareness-Lab-Anti-Phishing-Simulator",
+      "description": "Laboratório interativo de conscientização (blue team) focado em detecção de phishing e no comportamento do usuário.",
+      "language": "HTML",
+      "tags": ["phishing", "awareness", "blue team"]
+    }
+  ],
+  "links": [
+    { "label": "Portfólio", "url": "https://matheus-costa-silva-portfolio.vercel.app/", "icon": "custom:globe" },
+    { "label": "GitHub", "url": "https://github.com/M4H0R4G4", "icon": "github" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/matheus-costa-silva-1a0503353", "icon": "custom:linkedin" },
+    { "label": "E-mail", "url": "mailto:costasilvamatheus93@gmail.com", "icon": "custom:mail" }
+  ]
+}
