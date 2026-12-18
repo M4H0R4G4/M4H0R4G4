@@ -583,7 +583,7 @@ const cards = [
     name: 'streak',
     build: streakCard,
     width: '100%',
-    alt: `Contribuições${sampleNote}: ${streak.total} no último ano, sequência atual de ${streak.current.len} dias, maior sequência de ${streak.longest.len} dias.`,
+    alt: `Contribuições${sampleNote}: ${fmtNum(streak.total)} no último ano, sequência atual de ${plural(streak.current.len, 'dia', 'dias')}, maior sequência de ${plural(streak.longest.len, 'dia', 'dias')}.`,
   },
   { name: 'certifications', build: certs, width: '100%', alt: `Certificações: ${(config.certifications ?? []).flatMap((g) => g.items).join(', ')}.` },
   { name: 'projects', build: projectsHeading, width: '100%', alt: 'Projetos em destaque.' },
