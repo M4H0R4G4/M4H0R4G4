@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Números do GitHub: 39 commits, 0 PRs, 0 issues, 5 estrelas, 14 repositórios."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Números do GitHub: 40 commits, 0 PRs, 0 issues, 5 estrelas, 14 repositórios."></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Linguagens: Python 74,3%, TypeScript 13,2%, CSS 5,7%, HTML 3,7%, Batchfile 1,6%, outras 1,4%."></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contribuições: 53 no último ano, sequência atual de 1 dia, maior sequência de 3 dias."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contribuições: 54 no último ano, sequência atual de 2 dias, maior sequência de 3 dias."></picture>
 </p>
 
 <p align="center">
