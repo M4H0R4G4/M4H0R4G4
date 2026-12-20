@@ -18,7 +18,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contribuições: 54 no último ano, sequência atual de 2 dias, maior sequência de 3 dias."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contribuições: 45 no último ano, sequência atual de 0 dias, maior sequência de 3 dias."></picture>
 </p>
 
 <p align="center">
